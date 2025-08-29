@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "cypress": "^13.12.0"
+  },
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:open:mobile": "cypress open --config viewportWidth=370 viewportHeight=660",
+    "test:mobile": "cypress run --config viewportWidth=370 viewportHeight=660",
+    "test": "cypress run"
+  }
+}
